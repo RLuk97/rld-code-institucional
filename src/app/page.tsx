@@ -11,11 +11,14 @@ import GlowCard from "./components/GlowCard";
 import Terminal from "./components/Terminal";
 import ScrollProgress from "./components/ScrollProgress";
 import WhatsAppFloat from "./components/WhatsAppFloat";
+import Faq from "./components/Faq";
+import QuoteForm from "./components/QuoteForm";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
   { label: "Sobre nós", href: "#sobre" },
   { label: "Soluções", href: "#solucoes" },
+  { label: "Processo", href: "#processo" },
   { label: "Projetos", href: "#projetos" },
   { label: "Contato", href: "#contato" },
 ];
@@ -630,6 +633,31 @@ export default function Home() {
       {/* DIVISOR */}
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
 
+
+      {/* PERGUNTAS FREQUENTES */}
+      <section className="relative scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32">
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="mx-auto mb-14 max-w-2xl text-center">
+            <div className="mb-7 flex items-center justify-center gap-3">
+              <span className="h-px w-10 bg-[#1B2BEF]" />
+              <span className="text-xs font-bold uppercase tracking-[0.3em] text-[#1B2BEF]">
+                Perguntas frequentes
+              </span>
+              <span className="h-px w-10 bg-[#1B2BEF]" />
+            </div>
+
+            <h2 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+              Antes de chamar,
+              <span className="text-[#1B2BEF]"> tire a dúvida.</span>
+            </h2>
+          </div>
+
+          <Reveal>
+            <Faq />
+          </Reveal>
+        </div>
+      </section>
+
       {/* CONTATO */}
       <section
         id="contato"
@@ -695,6 +723,29 @@ export default function Home() {
                 <div className="h-px bg-white/10" />
 
                 <div className="flex items-start gap-5">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#5264FF]/20 bg-[#1B2BEF]/10 text-[#8190FF]">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5" aria-hidden="true">
+                      <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                      <circle cx="12" cy="12" r="4.2" />
+                      <circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-sm text-white/45">Instagram</p>
+                    <a
+                      href="https://www.instagram.com/rld_code"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 block text-base font-medium text-white transition hover:text-[#8190FF]"
+                    >
+                      @rld_code
+                    </a>
+                  </div>
+                </div>
+
+                <div className="h-px bg-white/10" />
+
+                <div className="flex items-start gap-5">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#5264FF]/20 bg-[#1B2BEF]/10 text-xl text-[#8190FF]">
                     ⌖
                   </div>
@@ -732,6 +783,10 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          <Reveal className="mt-16">
+            <QuoteForm />
+          </Reveal>
         </div>
       </section>
 
@@ -830,6 +885,16 @@ export default function Home() {
                 className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#1B1924] transition hover:text-[#1B2BEF]"
               >
                 WhatsApp
+                <span className="text-[#1B2BEF]">↗</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/rld_code"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-[#1B1924] transition hover:text-[#1B2BEF]"
+              >
+                Instagram @rld_code
                 <span className="text-[#1B2BEF]">↗</span>
               </a>
             </div>
