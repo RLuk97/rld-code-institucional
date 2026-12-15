@@ -13,6 +13,11 @@ import ScrollProgress from "./components/ScrollProgress";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 import Faq from "./components/Faq";
 import QuoteForm from "./components/QuoteForm";
+import Intro from "./components/Intro";
+import CursorGlow from "./components/CursorGlow";
+import BrowserFrame from "./components/BrowserFrame";
+import CodeRain from "./components/CodeRain";
+import EasterEgg from "./components/EasterEgg";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -85,6 +90,9 @@ const services = [
 export default function Home() {
   return (
     <main className="min-h-screen overflow-x-clip bg-[#1B1924] text-[#EFF2FC]">
+      <Intro />
+      <CursorGlow />
+      <EasterEgg />
       <ScrollProgress />
 
       {/* CABEÇALHO */}
@@ -542,7 +550,9 @@ export default function Home() {
           <article className="mt-16 grid overflow-hidden rounded-3xl border border-[#1B1924]/10 bg-white shadow-xl shadow-[#1B1924]/5 lg:grid-cols-2">
             {/* Prévia visual do site */}
             {/* Carrossel de imagens do projeto */}
-            <ProjectCarousel />
+            <BrowserFrame url="site-aninha-sandy.vercel.app">
+              <ProjectCarousel />
+            </BrowserFrame>
 
             {/* Informações do projeto */}
             <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-14">
@@ -663,6 +673,7 @@ export default function Home() {
         id="contato"
         className="relative overflow-hidden scroll-mt-20 bg-[#1B1924] py-24 sm:py-32"
       >
+        <CodeRain />
         <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-[#1B2BEF]/20 blur-[130px]" />
         <div className="pointer-events-none absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-[#1B2BEF]/10 blur-[120px]" />
 

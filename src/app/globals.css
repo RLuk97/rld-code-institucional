@@ -196,3 +196,21 @@ a {
     scroll-behavior: auto;
   }
 }
+
+/* Tela de abertura */
+.intro-logo {
+  animation: intro-in 0.85s ease-out both;
+}
+
+@keyframes intro-in {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}

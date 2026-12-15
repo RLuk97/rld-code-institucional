@@ -6,12 +6,12 @@ const questions = [
   {
     question: "Quanto custa um projeto?",
     answer:
-      "Depende do que você precisa: um site institucional, um sistema sob medida e um aplicativo têm escopos bem diferentes. Por isso, antes de qualquer valor, a gente conversa para entender o seu negócio e monta uma proposta clara, com escopo, prazo e investimento fechados sem surpresa no meio do caminho.",
+      "Depende do que você precisa: um site institucional, um sistema sob medida e um aplicativo têm escopos bem diferentes. Por isso, antes de qualquer valor, a gente conversa para entender o seu negócio e monta uma proposta clara, com escopo, prazo e investimento fechados — sem surpresa no meio do caminho.",
   },
   {
     question: "Quanto tempo leva para ficar pronto?",
     answer:
-      "Também varia com o tamanho do projeto. O prazo é definido junto com a proposta, antes de começar, e você acompanha a evolução validando cada etapa, nada de ficar meses sem saber em que pé está.",
+      "Também varia com o tamanho do projeto. O prazo é definido junto com a proposta, antes de começar, e você acompanha a evolução validando cada etapa — nada de ficar meses sem saber em que pé está.",
   },
   {
     question: "Vocês dão suporte depois da entrega?",
@@ -21,17 +21,17 @@ const questions = [
   {
     question: "Atendem fora de Manaus?",
     answer:
-      "Atendemos. Somos de Manaus – AM, mas todo o processo, conversa, proposta, acompanhamento e entrega, funciona de forma remota, para clientes de qualquer lugar do Brasil.",
+      "Atendemos. Somos de Manaus – AM, mas todo o processo — conversa, proposta, acompanhamento e entrega — funciona de forma remota, para clientes de qualquer lugar do Brasil.",
   },
   {
     question: "Já tenho um site ou sistema. Vocês melhoram?",
     answer:
-      "Melhoramos. Avaliamos o que você já tem, apontamos o que está travando resultado ou performance e propomos a evolução, seja um redesenho, novas funcionalidades ou uma reconstrução completa, se for o caso.",
+      "Melhoramos. Avaliamos o que você já tem, apontamos o que está travando resultado ou performance e propomos a evolução — seja um redesenho, novas funcionalidades ou uma reconstrução completa, se for o caso.",
   },
   {
     question: "Como começo?",
     answer:
-      "É só chamar no WhatsApp ou preencher o orçamento rápido aqui no site. A primeira conversa é para entender o seu desafio, sem compromisso, a partir dela montamos a proposta ideal para o seu momento.",
+      "É só chamar no WhatsApp ou preencher o orçamento rápido aqui no site. A primeira conversa é para entender o seu desafio, sem compromisso — a partir dela montamos a proposta ideal para o seu momento.",
   },
 ];
 
