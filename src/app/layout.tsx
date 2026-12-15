@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   // basta definir NEXT_PUBLIC_SITE_URL na Vercel (ou trocar o endereço abaixo).
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ??
-      "https://rld-code-institucional.vercel.app"
+      "https://rld-code-institucional-phi.vercel.app"
   ),
 
   title: {
