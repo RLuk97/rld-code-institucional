@@ -2,6 +2,7 @@
 import Image from "next/image";
 import ProjectCarousel from "./components/ProjectCarousel";
 import CurrentYear from "./components/CurrentYear";
+import Header from "./components/Header";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -74,42 +75,10 @@ export default function Home() {
   return (
     <main className="min-h-screen overflow-x-clip bg-[#1B1924] text-[#EFF2FC]">
       {/* CABEÇALHO */}
-      <header className="sticky top-0 z-50 border-b border-white/5 bg-[#1B1924]/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
-        <a href="#inicio" className="flex items-center">
-          <Image
-            src="/brand/logo-rld-branco.svg"
-            alt="RLD Code — Soluções Digitais"
-            width={190}
-            height={60}
-            priority
-            className="h-auto w-[160px] sm:w-[190px]"
-          />
-        </a>
-
-        <nav className="hidden items-center gap-9 md:flex">
-          {navigation.map((item) => (
-            <a
-              key={item.label}
-              href={item.href}
-              className="text-sm text-[#EFF2FC]/65 transition hover:text-white"
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
-
-        <a
-          href="#contato"
-          className="rounded-full border border-[#1B2BEF]/60 px-5 py-2.5 text-sm font-medium transition hover:bg-[#1B2BEF]"
-        >
-          Fale conosco ↗
-        </a>
-        </div>
-      </header>
+      <Header />
 
       {/* HERO */}
-      <section id="inicio" className="relative flex scroll-mt-24 min-h-[78vh] items-center">
+      <section id="inicio" className="relative flex scroll-mt-24 min-h-[92vh] items-center pt-24">
         <div className="pointer-events-none absolute -right-40 top-10 h-[500px] w-[500px] rounded-full bg-[#1B2BEF]/20 blur-[150px]" />
 
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-10 lg:py-24">
