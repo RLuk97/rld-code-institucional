@@ -297,8 +297,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* DIVISOR */}
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
 
       {/* SOLUÇÕES */}
       <section
@@ -429,8 +427,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* DIVISOR */}
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
 
 
       {/* COMO TRABALHAMOS */}
@@ -640,8 +636,6 @@ export default function Home() {
 
       {/* DIVISOR FINAL */}
       
-      {/* DIVISOR */}
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
 
 
       {/* PERGUNTAS FREQUENTES */}
