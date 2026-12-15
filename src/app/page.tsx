@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import ProjectCarousel from "./components/ProjectCarousel";
+import CurrentYear from "./components/CurrentYear";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -805,7 +806,7 @@ export default function Home() {
           {/* LINHA INFERIOR */}
           <div className="mt-16 flex flex-col gap-4 border-t border-[#1B1924]/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-[#1B1924]/45">
-              © {new Date().getFullYear()} RLD Code. Todos os direitos reservados.
+              © <CurrentYear /> RLD Code. Todos os direitos reservados.
             </p>
 
             <a
