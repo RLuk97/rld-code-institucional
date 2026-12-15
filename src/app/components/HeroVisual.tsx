@@ -126,17 +126,6 @@ export default function HeroVisual() {
           />
         </div>
 
-        {/* Cartões flutuantes */}
-        <div className="absolute -right-4 top-4 animate-[bounce_5s_ease-in-out_infinite] rounded-xl border border-white/10 bg-[#252331]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-right-10">
-          <span className="text-xs text-gray-400">Desenvolvimento</span>
-          <p className="mt-1 text-sm font-semibold text-[#EFF2FC]">Web & Apps</p>
-        </div>
-
-        <div className="absolute -bottom-2 -left-4 animate-[bounce_6s_ease-in-out_infinite] rounded-xl border border-white/10 bg-[#252331]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-left-10">
-          <span className="text-xs text-gray-400">Tecnologia</span>
-          <p className="mt-1 text-sm font-semibold text-[#EFF2FC]">Automação</p>
-        </div>
-
         <div className="absolute -left-2 top-14 h-3 w-3 rounded-full bg-[#5264FF] shadow-[0_0_20px_#5264FF]" />
         <div className="absolute -right-1 bottom-16 h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_15px_#93C5FD]" />
       </div>

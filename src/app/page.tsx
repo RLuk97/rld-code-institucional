@@ -8,6 +8,9 @@ import RotatingWord from "./components/RotatingWord";
 import Reveal from "./components/Reveal";
 import TechMarquee from "./components/TechMarquee";
 import GlowCard from "./components/GlowCard";
+import Terminal from "./components/Terminal";
+import ScrollProgress from "./components/ScrollProgress";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -79,6 +82,8 @@ const services = [
 export default function Home() {
   return (
     <main className="min-h-screen overflow-x-clip bg-[#1B1924] text-[#EFF2FC]">
+      <ScrollProgress />
+
       {/* CABEÇALHO */}
       <Header />
 
@@ -415,6 +420,86 @@ export default function Home() {
 
       {/* DIVISOR */}
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
+
+
+      {/* COMO TRABALHAMOS */}
+      <section id="processo" className="relative scroll-mt-20 overflow-hidden py-24 sm:py-32">
+        <div className="pointer-events-none absolute -left-40 bottom-0 h-96 w-96 rounded-full bg-[#1B2BEF]/15 blur-[140px]" />
+
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="grid items-center gap-16 lg:grid-cols-2">
+            <div>
+              <div className="mb-7 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#1B2BEF]" />
+                <span className="text-xs font-bold uppercase tracking-[0.3em] text-[#8D9AFF]">
+                  Como trabalhamos
+                </span>
+              </div>
+
+              <h2 className="max-w-xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+                Do primeiro papo
+                <span className="text-[#5264FF]"> à entrega.</span>
+              </h2>
+
+              <p className="mt-6 max-w-xl text-base leading-8 text-[#EFF2FC]/60">
+                Sem caixa-preta: você sabe exatamente em que pé está o seu
+                projeto, do entendimento inicial ao suporte depois da
+                entrega.
+              </p>
+
+              <div className="mt-12 space-y-0">
+                {[
+                  {
+                    number: "01",
+                    title: "Conversa e entendimento",
+                    description:
+                      "Ouvimos o seu desafio e entendemos o que o seu negócio realmente precisa — sem empurrar tecnologia desnecessária.",
+                  },
+                  {
+                    number: "02",
+                    title: "Proposta clara",
+                    description:
+                      "Escopo, prazo e investimento fechados antes de começar. Sem surpresa no meio do caminho.",
+                  },
+                  {
+                    number: "03",
+                    title: "Desenvolvimento acompanhado",
+                    description:
+                      "Você acompanha a evolução e valida cada etapa, com ajustes enquanto o projeto toma forma.",
+                  },
+                  {
+                    number: "04",
+                    title: "Entrega e suporte",
+                    description:
+                      "Colocamos no ar, ensinamos a usar e seguimos por perto para evoluir a solução com o seu negócio.",
+                  },
+                ].map((step, i) => (
+                  <Reveal key={step.number} delay={i * 110}>
+                    <div className="relative flex gap-6 pb-10 last:pb-0">
+                      {i < 3 && (
+                        <span className="absolute left-[27px] top-14 h-[calc(100%-56px)] w-px bg-gradient-to-b from-[#5264FF]/50 to-transparent" />
+                      )}
+                      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-[#5264FF]/40 bg-[#1B2BEF]/10 text-sm font-bold text-[#8D9AFF]">
+                        {step.number}
+                      </span>
+                      <div className="pt-1">
+                        <h3 className="text-lg font-semibold">{step.title}</h3>
+                        <p className="mt-2 max-w-md text-sm leading-7 text-[#EFF2FC]/55">
+                          {step.description}
+                        </p>
+                      </div>
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+
+            <Reveal delay={150}>
+              <Terminal />
+            </Reveal>
+          </div>
+        </div>
+      </section>
 
       {/* PROJETOS */}
       <section
@@ -767,6 +852,7 @@ export default function Home() {
         </div>
       </footer>
 
+      <WhatsAppFloat />
     </main>
   );
 }
