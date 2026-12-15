@@ -43,3 +43,156 @@ button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* ===== Animações do site institucional ===== */
+
+/* Ícones em órbita no banner */
+.orbit-ring {
+  animation: orbit-spin 46s linear infinite;
+}
+
+.orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform: rotate(var(--angle)) translateY(calc(-1 * min(11rem, 42vw))) rotate(calc(-1 * var(--angle)));
+}
+
+@media (min-width: 640px) {
+  .orbit-item {
+    transform: rotate(var(--angle)) translateY(-12rem) rotate(calc(-1 * var(--angle)));
+  }
+}
+
+.orbit-bob {
+  translate: -50% -50%;
+  animation:
+    orbit-counter 46s linear infinite,
+    orbit-bob 4.5s ease-in-out infinite;
+  animation-delay: 0s, var(--delay, 0s);
+}
+
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-counter {
+  to {
+    rotate: -360deg;
+  }
+}
+
+@keyframes orbit-bob {
+  0%,
+  100% {
+    margin-top: 0;
+  }
+  50% {
+    margin-top: -8px;
+  }
+}
+
+/* Cursor da palavra rotativa */
+.typing-caret {
+  display: inline-block;
+  width: 3px;
+  height: 0.85em;
+  margin-left: 4px;
+  vertical-align: -0.08em;
+  background: #5264ff;
+  animation: caret-blink 0.9s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Surgimento ao rolar */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Faixa infinita de tecnologias */
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Brilho que segue o mouse nos cartões de soluções */
+.glow-card {
+  position: relative;
+}
+
+.glow-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(82, 100, 255, 0.16),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.glow-card:hover::before {
+  opacity: 1;
+}
+
+/* Grade tecnológica do banner */
+.tech-grid {
+  background-image:
+    linear-gradient(rgba(82, 100, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(82, 100, 255, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, black 30%, transparent 75%);
+}
+
+/* Respeita quem prefere menos movimento no aparelho */
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring,
+  .orbit-bob,
+  .marquee-track,
+  .typing-caret {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

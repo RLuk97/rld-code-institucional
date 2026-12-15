@@ -3,6 +3,11 @@ import Image from "next/image";
 import ProjectCarousel from "./components/ProjectCarousel";
 import CurrentYear from "./components/CurrentYear";
 import Header from "./components/Header";
+import HeroVisual from "./components/HeroVisual";
+import RotatingWord from "./components/RotatingWord";
+import Reveal from "./components/Reveal";
+import TechMarquee from "./components/TechMarquee";
+import GlowCard from "./components/GlowCard";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -79,6 +84,7 @@ export default function Home() {
 
       {/* HERO */}
       <section id="inicio" className="relative flex scroll-mt-24 min-h-[92vh] items-center pt-24">
+        <div className="tech-grid pointer-events-none absolute inset-0" />
         <div className="pointer-events-none absolute -right-40 top-10 h-[500px] w-[500px] rounded-full bg-[#1B2BEF]/20 blur-[150px]" />
 
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-10 lg:py-24">
@@ -91,8 +97,9 @@ export default function Home() {
             </div>
 
             <h1 className="max-w-full break-words text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-7xl">
-              Desenvolvemos a tecnologia que{" "}
-              <span className="text-[#5264FF]">escala o seu negócio.</span>
+              Desenvolvemos <RotatingWord />
+              <br />
+              que escalam o seu negócio.
             </h1>
 
             <p className="mt-8 max-w-2xl text-base leading-8 text-[#EFF2FC]/60 sm:text-lg">
@@ -123,46 +130,11 @@ export default function Home() {
           </div>
 
           {/* Elemento visual tecnológico */}
-          <div className="relative flex min-h-[360px] items-center justify-center sm:min-h-[460px] lg:min-h-[560px]">
-            <div className="absolute h-64 w-64 rounded-full bg-[#1B2BEF]/25 blur-[90px] sm:h-96 sm:w-96" />
-
-            <div className="relative flex h-64 w-64 items-center justify-center sm:h-80 sm:w-80">
-              <div className="absolute inset-0 rounded-full border border-[#1B2BEF]/25" />
-              <div className="absolute inset-5 rounded-full border border-[#1B2BEF]/30 [transform:rotateX(65deg)_rotateZ(-25deg)]" />
-              <div className="absolute inset-0 animate-[spin_35s_linear_infinite] rounded-full border border-dashed border-[#5264FF]/50" />
-              <div className="absolute inset-10 rounded-full border border-white/10 [transform:rotateX(65deg)_rotateZ(35deg)]" />
-
-              <div className="relative flex h-36 w-36 items-center justify-center rounded-full border border-[#5264FF]/50 bg-gradient-to-br from-[#1B2BEF]/40 via-[#1B2BEF]/10 to-transparent shadow-[0_0_80px_rgba(27,43,239,0.35)] backdrop-blur-xl sm:h-44 sm:w-44">
-                <div className="absolute inset-3 rounded-full border border-white/10" />
-                <Image
-                  src="/brand/rld-icon-branco.svg"
-                  alt="Ícone RLD Code"
-                  width={100}
-                  height={100}
-                  priority
-                  className="h-16 w-16 object-contain sm:h-20 sm:w-20"
-                />
-              </div>
-
-              <div className="absolute -right-8 top-8 animate-[bounce_5s_ease-in-out_infinite] rounded-xl border border-white/10 bg-[#252331]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-right-12">
-                <span className="text-xs text-gray-400">Desenvolvimento</span>
-                <p className="mt-1 text-sm font-semibold text-[#EFF2FC]">Web & Apps</p>
-              </div>
-
-              <div className="absolute -bottom-3 -left-8 animate-[bounce_6s_ease-in-out_infinite] rounded-xl border border-white/10 bg-[#252331]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-left-12">
-                <span className="text-xs text-gray-400">Tecnologia</span>
-                <p className="mt-1 text-sm font-semibold text-[#EFF2FC]">Automação</p>
-              </div>
-
-              <div className="absolute -left-5 top-16 h-3 w-3 rounded-full bg-[#5264FF] shadow-[0_0_20px_#5264FF]" />
-              <div className="absolute -right-2 bottom-20 h-2 w-2 rounded-full bg-blue-300 shadow-[0_0_15px_#93C5FD]" />
-            </div>
-          </div>
+          <HeroVisual />
         </div>
       </section>
 
-      {/* DIVISOR */}
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-[#1B2BEF]/50 to-transparent" />
+      <TechMarquee />
 
       {/* SOBRE NÓS */}
       <section
@@ -289,9 +261,9 @@ export default function Home() {
             </div>
 
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-              {values.map((value) => (
+              {values.map((value, i) => (
+                <Reveal key={value.number} delay={i * 90}>
                 <div
-                  key={value.number}
                   className="group rounded-2xl border border-[#1B1924]/10 bg-white/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1B2BEF]/40 hover:shadow-xl hover:shadow-[#1B2BEF]/5"
                 >
                   <span className="text-sm font-bold text-[#1B2BEF]/60">
@@ -302,6 +274,7 @@ export default function Home() {
                     {value.description}
                   </p>
                 </div>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -343,10 +316,11 @@ export default function Home() {
           </div>
 
           <div className="mt-16 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {services.map((service) => (
+            {services.map((service, i) => (
+              <Reveal key={service.number} delay={(i % 3) * 110} className="h-full">
+              <GlowCard>
               <article
-                key={service.number}
-                className="group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-white/[0.025] p-7 transition duration-500 hover:-translate-y-2 hover:border-[#5264FF]/50 hover:bg-white/[0.05] hover:shadow-[0_20px_60px_rgba(27,43,239,0.12)] sm:p-8"
+                className="group relative h-full overflow-hidden rounded-2xl border border-white/[0.08] bg-white/[0.025] p-7 transition duration-500 hover:border-[#5264FF]/50 hover:bg-white/[0.05] hover:shadow-[0_20px_60px_rgba(27,43,239,0.12)] sm:p-8"
               >
                 <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-[#1B2BEF]/0 blur-[70px] transition duration-500 group-hover:bg-[#1B2BEF]/30" />
 
@@ -405,6 +379,8 @@ export default function Home() {
                   </a>
                 </div>
               </article>
+              </GlowCard>
+              </Reveal>
             ))}
           </div>
 
