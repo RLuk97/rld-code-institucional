@@ -72,9 +72,10 @@ const services = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#1B1924] text-[#EFF2FC]">
+    <main className="min-h-screen overflow-x-clip bg-[#1B1924] text-[#EFF2FC]">
       {/* CABEÇALHO */}
-      <header className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-6 py-7 lg:px-10">
+      <header className="sticky top-0 z-50 border-b border-white/5 bg-[#1B1924]/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
         <a href="#inicio" className="flex items-center">
           <Image
             src="/brand/logo-rld-branco.svg"
@@ -104,10 +105,11 @@ export default function Home() {
         >
           Fale conosco ↗
         </a>
+        </div>
       </header>
 
       {/* HERO */}
-      <section id="inicio" className="relative flex min-h-[78vh] items-center">
+      <section id="inicio" className="relative flex scroll-mt-24 min-h-[78vh] items-center">
         <div className="pointer-events-none absolute -right-40 top-10 h-[500px] w-[500px] rounded-full bg-[#1B2BEF]/20 blur-[150px]" />
 
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-10 lg:py-24">
@@ -196,7 +198,7 @@ export default function Home() {
       {/* SOBRE NÓS */}
       <section
         id="sobre"
-        className="relative overflow-hidden bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32"
+        className="relative overflow-hidden scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32"
       >
         <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#1B2BEF]/10 blur-[120px]" />
 
@@ -343,7 +345,7 @@ export default function Home() {
       {/* SOLUÇÕES */}
       <section
         id="solucoes"
-        className="relative overflow-hidden bg-[#1B1924] py-24 sm:py-32"
+        className="relative overflow-hidden scroll-mt-20 bg-[#1B1924] py-24 sm:py-32"
       >
         <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#1B2BEF]/15 blur-[130px]" />
         <div className="pointer-events-none absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-[#1B2BEF]/10 blur-[120px]" />
@@ -472,7 +474,7 @@ export default function Home() {
       {/* PROJETOS */}
       <section
         id="projetos"
-        className="relative overflow-hidden bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32"
+        className="relative overflow-hidden scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32"
       >
         <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-[#1B2BEF]/10 blur-[130px]" />
 
@@ -601,7 +603,7 @@ export default function Home() {
       {/* CONTATO */}
       <section
         id="contato"
-        className="relative overflow-hidden bg-[#1B1924] py-24 sm:py-32"
+        className="relative overflow-hidden scroll-mt-20 bg-[#1B1924] py-24 sm:py-32"
       >
         <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-[#1B2BEF]/20 blur-[130px]" />
         <div className="pointer-events-none absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-[#1B2BEF]/10 blur-[120px]" />
