@@ -262,9 +262,9 @@ export default function Home() {
 
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
               {values.map((value, i) => (
-                <Reveal key={value.number} delay={i * 90}>
+                <Reveal key={value.number} delay={i * 90} className="h-full">
                 <div
-                  className="group rounded-2xl border border-[#1B1924]/10 bg-white/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1B2BEF]/40 hover:shadow-xl hover:shadow-[#1B2BEF]/5"
+                  className="group h-full rounded-2xl border border-[#1B1924]/10 bg-white/60 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1B2BEF]/40 hover:shadow-xl hover:shadow-[#1B2BEF]/5"
                 >
                   <span className="text-sm font-bold text-[#1B2BEF]/60">
                     {value.number}
