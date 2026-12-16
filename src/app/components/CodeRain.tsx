@@ -39,7 +39,7 @@ export default function CodeRain() {
       ctx!.fillStyle = "rgba(27,25,36,0.16)";
       ctx!.fillRect(0, 0, canvas!.width, canvas!.height);
       ctx!.font = "14px monospace";
-      ctx!.fillStyle = "rgba(82,100,255,0.35)";
+      ctx!.fillStyle = "rgba(110,130,255,0.75)";
 
       columns.forEach((y, i) => {
         const char = chars[Math.floor(Math.random() * chars.length)];
@@ -80,7 +80,7 @@ export default function CodeRain() {
     <canvas
       ref={ref}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full w-full opacity-60 [mask-image:radial-gradient(ellipse_75%_80%_at_50%_50%,black_20%,transparent_80%)]"
+      className="pointer-events-none absolute inset-0 h-full w-full opacity-90 [mask-image:radial-gradient(ellipse_75%_80%_at_50%_50%,black_35%,transparent_92%)]"
     />
   );
 }
