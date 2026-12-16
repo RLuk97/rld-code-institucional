@@ -10,6 +10,8 @@
 
 Site institucional oficial da **RLD Code**, empresa de tecnologia de Manaus (AM) dedicada ao desenvolvimento de soluções digitais práticas, inteligentes e alinhadas às necessidades de cada cliente.
 
+Publicado em **https://rld-code-institucional-phi.vercel.app/** (endereço provisório da Vercel). O domínio próprio `rldcode.com.br` ainda está pendente de compra/conexão; enquanto isso, o link da bio do Instagram é o WhatsApp.
+
 A página apresenta a empresa, suas soluções e seu portfólio, com canais diretos de contato por WhatsApp e e-mail para novos projetos.
 
 ## Sobre a RLD Code
@@ -22,11 +24,16 @@ A RLD Code atua de forma estratégica e consultiva, transformando desafios empre
 
 ## O que o site apresenta
 
-- **Início** — apresentação da empresa e chamada para conhecer as soluções e os projetos.
+- **Início** — banner com palavra rotativa (sites/sistemas/aplicativos/automações) e ícones de tecnologias oficiais em órbita ao redor do símbolo da RLD.
 - **Sobre nós** — missão, visão e valores da RLD Code.
-- **Soluções** — serviços oferecidos, com descrição e áreas de atuação de cada um.
-- **Projetos** — portfólio com projeto em destaque e carrossel de imagens.
-- **Contato** — canais de atendimento com chamada direta para o WhatsApp e e-mail comercial.
+- **Soluções** — serviços oferecidos, com globo de pontos (“De Manaus para o Brasil”) ao lado do título da seção.
+- **Processo** — “Como trabalhamos” em 4 passos, com janela de terminal que digita as etapas e repete em loop com pausa.
+- **Projetos** — portfólio com projeto em destaque em moldura de navegador e carrossel de imagens.
+- **Sistema sob medida** — mini painel clicável de demonstração (abas Pedidos/Estoque/Relatório, dados fictícios rotulados como demonstração).
+- **Dúvidas** — FAQ com perguntas frequentes.
+- **Contato** — chuva de código de fundo, orçamento rápido que abre o WhatsApp com a mensagem montada, e-mail comercial e Instagram [@rld_code](https://www.instagram.com/rld_code).
+
+Também fazem parte da experiência: cabeçalho transparente no topo e sólido ao rolar, botão flutuante de WhatsApp, favicon com o ícone da RLD, dados estruturados (JSON-LD) para buscadores e respeito a `prefers-reduced-motion`.
 
 ## Soluções oferecidas
 
@@ -53,7 +60,7 @@ Funcionalidades desenvolvidas:
 - Finalização de pedidos pelo WhatsApp
 - Painel administrativo para gerenciamento
 
-🔗 [Visitar o projeto](https://site-aninha-sandy.vercel.app/)
+🔗 [Visitar o projeto](https://lojadaeliane.com.br/)
 
 ## Tecnologias
 
@@ -64,7 +71,9 @@ Funcionalidades desenvolvidas:
 - [ESLint](https://eslint.org)
 - Fonte [Montserrat](https://fonts.google.com/specimen/Montserrat), via `next/font`
 
-O site também conta com metadados de SEO e compartilhamento (Open Graph e Twitter Card) configurados em `src/app/layout.tsx`.
+Identidade visual: tipografia Montserrat; cores White `#eff2fc`, Dark Blue `#1b1924` e Main Blue `#1b2bef`; logos em versões azul, branca, cinza e escura em `public/brand/`.
+
+O site também conta com metadados de SEO e compartilhamento (Open Graph e Twitter Card) configurados em `src/app/layout.tsx` e dados estruturados JSON-LD da empresa.
 
 ## Estrutura do projeto
 
@@ -75,8 +84,8 @@ rld-code-institucional/
 │   └── projects/           # Imagens dos projetos do portfólio
 ├── src/
 │   └── app/
-│       ├── components/
-│       │   └── ProjectCarousel.tsx   # Carrossel de imagens do projeto em destaque
+│       ├── components/     # Órbita, terminal, painel de demonstração, globo,
+│       │                   # chuva de código, FAQ, orçamento e demais peças
 │       ├── favicon.ico
 │       ├── globals.css     # Estilos globais
 │       ├── layout.tsx      # Layout raiz, fonte e metadados de SEO
