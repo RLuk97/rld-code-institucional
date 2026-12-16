@@ -134,7 +134,7 @@ export default function DemoPanel() {
       </div>
 
       <p className="px-5 pb-5 text-center text-xs text-[#1B1924]/45">
-        Demonstração interativa com dados fictícios — toque nas abas e nos botões.
+        Demonstração interativa com dados fictícios, toque nas abas e nos botões.
         O sistema real é feito sob medida para a sua operação.
       </p>
     </div>
