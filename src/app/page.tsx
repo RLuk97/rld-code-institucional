@@ -664,7 +664,7 @@ export default function Home() {
 
 
       {/* DEMONSTRAÇÃO INTERATIVA */}
-      <section className="relative scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32">
+      <section className="relative scroll-mt-20 bg-[#EFF2FC] text-[#1B1924]">
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2 lg:px-10">
           <div>
             <div className="mb-7 flex items-center gap-3">
