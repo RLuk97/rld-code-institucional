@@ -18,6 +18,8 @@ import CursorGlow from "./components/CursorGlow";
 import BrowserFrame from "./components/BrowserFrame";
 import CodeRain from "./components/CodeRain";
 import EasterEgg from "./components/EasterEgg";
+import DemoPanel from "./components/DemoPanel";
+import PointsGlobe from "./components/PointsGlobe";
 
 const navigation = [
   { label: "Início", href: "#inicio" },
@@ -87,9 +89,31 @@ const services = [
   },
 ];
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "RLD Code",
+  description: "Desenvolvimento de sites, sistemas personalizados, aplicativos Android, integrações e automações em Manaus, Amazonas.",
+  url: "https://rld-code-institucional-phi.vercel.app/",
+  email: "rld.code25@gmail.com",
+  telephone: "+55 92 98492-4918",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Manaus",
+    addressRegion: "AM",
+    addressCountry: "BR",
+  },
+  areaServed: "Brasil",
+  sameAs: ["https://www.instagram.com/rld_code"],
+};
+
 export default function Home() {
   return (
     <main className="min-h-screen overflow-x-clip bg-[#1B1924] text-[#EFF2FC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Intro />
       <CursorGlow />
       <EasterEgg />
@@ -638,6 +662,33 @@ export default function Home() {
       
 
 
+
+      {/* DEMONSTRAÇÃO INTERATIVA */}
+      <section className="relative scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <div className="mb-7 flex items-center gap-3">
+              <span className="h-px w-10 bg-[#1B2BEF]" />
+              <span className="text-xs font-bold uppercase tracking-[0.3em] text-[#1B2BEF]">
+                Sistema sob medida
+              </span>
+            </div>
+            <h2 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+              Toque e veja como
+              <span className="text-[#1B2BEF]"> um painel funciona.</span>
+            </h2>
+            <p className="mt-7 max-w-xl text-base leading-8 text-[#1B1924]/60 sm:text-lg">
+              Pedidos, estoque e relatório num lugar só, do jeito que a sua
+              operação precisa. Mexa na demonstração ao lado: avance um
+              pedido, ajuste o estoque e veja o relatório responder.
+            </p>
+          </div>
+          <Reveal>
+            <DemoPanel />
+          </Reveal>
+        </div>
+      </section>
+
       {/* PERGUNTAS FREQUENTES */}
       <section className="relative scroll-mt-20 bg-[#EFF2FC] py-24 text-[#1B1924] sm:py-32">
         <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
@@ -701,6 +752,13 @@ export default function Home() {
                 Falar com a RLD Code
                 <span>↗</span>
               </a>
+
+              <div className="mt-12">
+                <PointsGlobe />
+                <p className="mt-2 text-center text-xs font-semibold uppercase tracking-[0.25em] text-[#EFF2FC]/40">
+                  De Manaus para o Brasil
+                </p>
+              </div>
             </div>
 
             {/* INFORMAÇÕES DE CONTATO */}
