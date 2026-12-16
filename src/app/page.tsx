@@ -546,7 +546,7 @@ export default function Home() {
           <article className="mt-16 grid overflow-hidden rounded-3xl border border-[#1B1924]/10 bg-white shadow-xl shadow-[#1B1924]/5 lg:grid-cols-2">
             {/* Prévia visual do site */}
             {/* Carrossel de imagens do projeto */}
-            <BrowserFrame url="site-aninha-sandy.vercel.app">
+            <BrowserFrame url="lojadaeliane.com.br">
               <ProjectCarousel />
             </BrowserFrame>
 
@@ -602,7 +602,7 @@ export default function Home() {
               </div>
 
               <a
-                href="https://site-aninha-sandy.vercel.app/"
+                href="https://lojadaeliane.com.br/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 inline-flex w-fit items-center gap-3 rounded-full bg-[#1B2BEF] px-7 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[#3545FF] hover:shadow-lg hover:shadow-[#1B2BEF]/20"
