@@ -57,7 +57,7 @@ a {
   left: 50%;
   width: 0;
   height: 0;
-  transform: rotate(var(--angle)) translateY(calc(-1 * min(11rem, 42vw))) rotate(calc(-1 * var(--angle)));
+  transform: rotate(var(--angle)) translateY(calc(-1 * min(11rem, 36vw))) rotate(calc(-1 * var(--angle)));
 }
 
 @media (min-width: 640px) {
