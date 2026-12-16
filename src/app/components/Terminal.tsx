@@ -29,10 +29,7 @@ export default function Terminal() {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setStarted(true);
-            observer.unobserve(entry.target);
-          }
+          setStarted(entry.isIntersecting);
         });
       },
       { threshold: 0.35 }
@@ -43,10 +40,13 @@ export default function Terminal() {
   }, []);
 
   useEffect(() => {
-    if (!started || shown >= lines.length) return;
+    if (!started) return;
     const timer = setTimeout(
-      () => setShown((current) => current + 1),
-      shown === 0 ? 500 : 750
+      () =>
+        setShown((current) =>
+          current >= lines.length ? 0 : current + 1
+        ),
+      shown >= lines.length ? 3800 : shown === 0 ? 500 : 750
     );
     return () => clearTimeout(timer);
   }, [started, shown]);
