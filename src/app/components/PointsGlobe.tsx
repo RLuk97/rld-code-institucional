@@ -103,7 +103,7 @@ export default function PointsGlobe() {
     <canvas
       ref={ref}
       aria-hidden="true"
-      className="pointer-events-none mx-auto aspect-square w-full max-w-[340px] opacity-90"
+      className="pointer-events-none mx-auto aspect-square w-full max-w-[420px] opacity-90"
     />
   );
 }

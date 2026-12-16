@@ -331,6 +331,7 @@ export default function Home() {
         <div className="pointer-events-none absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-[#1B2BEF]/10 blur-[120px]" />
 
         <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
           <div className="max-w-3xl">
             <div className="mb-7 flex items-center gap-3">
               <span className="h-px w-10 bg-[#5264FF]" />
@@ -351,6 +352,14 @@ export default function Home() {
               aos objetivos da sua empresa. Soluções pensadas para resolver
               desafios reais e acompanhar o crescimento do seu negócio.
             </p>
+          </div>
+
+          <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[420px]">
+            <PointsGlobe />
+            <p className="mt-2 text-center text-xs font-semibold uppercase tracking-[0.25em] text-[#EFF2FC]/40">
+              De Manaus para o Brasil
+            </p>
+          </div>
           </div>
 
           <div className="mt-16 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -753,12 +762,6 @@ export default function Home() {
                 <span>↗</span>
               </a>
 
-              <div className="mt-12">
-                <PointsGlobe />
-                <p className="mt-2 text-center text-xs font-semibold uppercase tracking-[0.25em] text-[#EFF2FC]/40">
-                  De Manaus para o Brasil
-                </p>
-              </div>
             </div>
 
             {/* INFORMAÇÕES DE CONTATO */}
