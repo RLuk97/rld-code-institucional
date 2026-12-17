@@ -10,11 +10,10 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  // Domínio oficial do site. Ao registrar um domínio próprio,
-  // basta definir NEXT_PUBLIC_SITE_URL na Vercel (ou trocar o endereço abaixo).
+  // Domínio oficial do site (NEXT_PUBLIC_SITE_URL na Vercel pode sobrescrever).
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ??
-      "https://rld-code-institucional-phi.vercel.app"
+      "https://rldcode.com.br"
   ),
 
   title: {

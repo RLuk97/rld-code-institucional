@@ -10,7 +10,7 @@
 
 Site institucional oficial da **RLD Code**, empresa de tecnologia de Manaus (AM) dedicada ao desenvolvimento de soluções digitais práticas, inteligentes e alinhadas às necessidades de cada cliente.
 
-Publicado em **https://rld-code-institucional-phi.vercel.app/** (endereço provisório da Vercel). O domínio próprio `rldcode.com.br` ainda está pendente de compra/conexão; enquanto isso, o link da bio do Instagram é o WhatsApp.
+Publicado em **https://rldcode.com.br/** (domínio próprio, registrado no Registro.br e conectado à Vercel).
 
 A página apresenta a empresa, suas soluções e seu portfólio, com canais diretos de contato por WhatsApp e e-mail para novos projetos.
 

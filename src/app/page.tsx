@@ -94,7 +94,7 @@ const jsonLd = {
   "@type": "ProfessionalService",
   name: "RLD Code",
   description: "Desenvolvimento de sites, sistemas personalizados, aplicativos Android, integrações e automações em Manaus, Amazonas.",
-  url: "https://rld-code-institucional-phi.vercel.app/",
+  url: "https://rldcode.com.br/",
   email: "rld.code25@gmail.com",
   telephone: "+55 92 98492-4918",
   address: {
